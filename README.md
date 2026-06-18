@@ -1,12 +1,12 @@
-# Schelling-Segregationsmodell
+# Schelling Segregation Model
 
-Eine einfache Python-Implementierung des **Schelling-Segregationsmodells** zur Simulation, wie lokale Nachbarschaftspräferenzen zu großräumigen Segregationsmustern führen können.
-Dieses Projekt modelliert die Wohnsegregation mithilfe eines gitterbasierten Agentensystems.
-Agenten gehören einer von zwei Gruppen an (**rot** oder **blau**) und bewerten ihre Zufriedenheit anhand der Zusammensetzung ihrer Nachbarzellen.
+A simple Python implementation of the **Schelling Segregation Model** to simulate how local neighborhood preferences can lead to large-scale segregation patterns.
+This project models residential segregation using a grid-based agent system.
+Agents belong to one of two groups (**red** or **blue**) and evaluate their satisfaction based on the composition of their neighboring cells.
 
-## Installation / Voraussetzungen
+## Installation / Prerequisites
 
-Benötigte Software: Python 3.9, Visual Studio
+Required software: Python 3.9, Visual Studio
 
 Clone the repository:
             bash id="z08c1s"
@@ -17,36 +17,38 @@ Install dependencies:
             bash id="f1r0e6"
             pip install numpy matplotlib
 
-## Nutzung
+## Usage
 
-Führen Sie die Simulation aus:
+Run the simulation:
 
 bash id="6oqxzr"
 python schelling_model.py
 
 
-Das Skript führt folgende Schritte aus:
+The script performs the following steps:
 
-* Erstellen des Ausgangsgitters
-* Anzeigen des Ausgangszustands
-* Simulieren der Agentenbewegungen
-* Berechnen der Segregationsgrade
-* Anzeigen des Endzustands
+* Create the initial grid
+* Display the initial state
+* Simulate agent movements
+* Calculate the segregation levels
+* Display the final state
 
-In der Markdown Datei 'report.md' ist der Bericht zum Modell verfügbar. Im Ordner 'images' können die zugehörigen Abbildungen eingesehen werden.
+The report on the model is available in the Markdown file ‘report.md’. The corresponding figures can be viewed in the ‘images’ folder.
 
-## Struktur des Repositories
+## Repository Structure
 
-- `report.md` – Bericht
-- `images/` – JPG-Grafiken für den Bericht
+- `report.md` – Report
+- `images/` – JPG images for the report
 - `main.py` – Code
 
-## Kontakt
+## Contact
 
-Universität Graz, Institut für Umweltsystemwissenschaften
+University of Graz, Institute for Environmental Systems Science
+Denzel, Nella; 
+Klammer, Marina; 
+Karahodžić, Esma; 
+Ramljak, Antonia
 
-Denzel, Nella; Klammer, Marina; Karahodžić, Esma; Ramljak, Antonia
-
-## Lizenz
+## License
 
 This project is for academic and educational purposes.
